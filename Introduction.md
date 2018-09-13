@@ -17,4 +17,4 @@ I promise it's gonna be short as is.
 
 For now, just sit back and allow me to give you the free college course you wish you had gotten sooner.
 
-- Osiris
+-Osiris
