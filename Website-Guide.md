@@ -1,5 +1,3 @@
-# Website Guide
-
 ### Introduction
 
 First of all if you are reading this it probably means I am gone (graduated).
