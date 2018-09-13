@@ -1,5 +1,3 @@
-### Introduction
-
 First of all if you are reading this it probably means I am gone (graduated).
 Sorry for your great loss; however, congratulations on now being the proud owner of this very fine website.
 
