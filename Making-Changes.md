@@ -1,17 +1,33 @@
 ### Workflow
-To make changes to the website you need to commit changes to the master branch. While developing it is best to make a new branch that is named after the update or change. This way no big mistakes make it through to the live version without being checked over.
+To make changes to the website you need to commit changes to the master branch. While developing it is best to make a new branch that is named after the update or change. For example, if you are updating some links you can title the branch 'updating links' or if you are adding more brothers you can title it 'adding new brothers'. This way no big mistakes make it through to the live version without being checked over.
 
-You can use any text editor to make the changes but if you need a starting place Atom is a good one that is very simple to use. After making changes you can commit the changes and then push them to GitHub. Afterwards you can merge the development branch with the master to push the changes to the live version.
+You can use any text editor to make the changes but if you need a starting place Atom is a good one that is very simple to use. After making changes you can commit the files and then push them to your branch. Then you can create a pull request with the master to push your changes to the live site.
 
-### File Structure
-This website is build with Jekyll, a static site generator. In other words it takes files with markdown and renders them into basic html pages. It can do a bunch of cool things like compile Sass or include logic statements and loops. This hardly scratches the surface of what is possible but you get the point.
+### Getting Started
+This website is built with Jekyll, a static site generator. In other words it takes files with markdown and renders them into basic html pages. It can do a bunch of cool things like compile Sass, include logic statements and loops, and a lot more. This hardly scratches the surface of what is possible but you get the point.
 
-If you don't have Jekyll installed already you can do so using a command in terminal.
+First thing you want to do is clone the repository to your local machine.
 
-`$ gem install bundler jekyll`
+`git clone https://github.com/ymsimei/Chi-Zeta.git`
 
-That should install all the necessary packages for you. Then you just need to navigate into the folder of the version of the website on your computer, known as the local repository. Then type the following command to have Jekyll run the website locally on your computer.
+Then navigate into the directory.
 
-`$ jekyll serve`
+`cd Chi-Zeta`
 
-This will host the website on a specific port that should be listed in the log after launching it. This log will let you know of any issues that Jekyll can find. Most of them deal with missing files or incorrect syntax so it is very helpful.
+Now that we are inside the directory you can host a local version of the site with Jekyll.
+
+`bundle exec jekyll serve`
+
+In your browser, navigate to localhost:4000. You should see your own version of the site. From here you can open the folder containing this repository inside of your favorite editor.
+
+When you are done making changes you can stage all updated files using Git.
+
+`git add .`
+
+Then put your staged files into a commit.
+
+`git commit`
+
+Finally you can push your changes to the branch.
+
+`git push`
