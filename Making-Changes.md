@@ -22,7 +22,7 @@ In your browser, navigate to localhost:4000. You should see your own version of 
 
 When you are done making changes you can stage all updated files using Git.
 
-`git add .`
+`git add --a`
 
 Then put your staged files into a commit.
 
